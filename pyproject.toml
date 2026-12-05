@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 140
+[tool.ruff.lint]
+select = ["E", "F", "B"]
+ignore = ["E501", "E701", "E702", "E741", "B905"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
